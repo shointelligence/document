@@ -93,20 +93,6 @@ values: 120, 150, 180
 
 ---
 
-## 🌐 GitHub Pagesで公開する方法
-
-**大事なこと：`index.html` はリポジトリの一番上（ルート）に置いてください。**
-zipを展開したときにできる `my-text-editor/` のようなフォルダごとアップロードすると、404（Not Found）になります。
-
-1. GitHubで新しいリポジトリ（例: `my-text-editor`、**Public** を選択）を作成します。
-2. zipを展開し、**中身（`index.html`, `css/`, `js/`, `404.html`, `.nojekyll`）だけ**をリポジトリの直下にアップロードします。
-   - ブラウザからの場合：「uploading an existing file」で中身をすべてドラッグ＆ドロップ。
-   - Gitの場合：展開先フォルダで `git add .` → `git commit` → `git push`。
-3. リポジトリの **Settings → Pages** を開きます。
-4. **Build and deployment → Source** を `Deploy from a branch`、**Branch** を `main` / `/ (root)` に設定して Save します。
-5. 1〜3分待ってから、`https://<ユーザー名>.github.io/<リポジトリ名>/` を開きます（反映直後は古いページが出ることがあるため、再読み込みしてください）。
-
-### 404が出るときの確認項目
 
 | 確認 | 対処 |
 |---|---|

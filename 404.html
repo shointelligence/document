@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>ページが見つかりません — Private Writer</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", "Noto Sans JP", system-ui, sans-serif;
+      background: #f3f5fb; color: #1c1f2b; text-align: center; padding: 1.5rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0e1017; color: #e8eaf3; }
+      a.btn { background: #8b8cff; color: #14161a; }
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 0.6rem; }
+    p { color: #6b7187; line-height: 1.8; margin: 0 0 1.4rem; }
+    a.btn {
+      display: inline-block; padding: 0.7rem 1.4rem; border-radius: 999px;
+      background: linear-gradient(135deg, #5b5bd6, #2fb6e8); color: #fff;
+      text-decoration: none; font-weight: 600;
+    }
+    code { font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p style="font-size:2.4rem;margin:0">✒</p>
+    <h1>ページが見つかりません</h1>
+    <p>アドレスが間違っているか、ファイルが公開されていません。<br>
+      GitHub Pages では <code>index.html</code> がリポジトリの一番上にある必要があります。</p>
+    <a class="btn" id="home-link" href="./">トップページへ</a>
+  </main>
+  <script>
+    // プロジェクトサイト（https://ユーザー名.github.io/リポジトリ名/）の場合、トップのパスを求める
+    (function () {
+      var parts = location.pathname.split("/").filter(Boolean);
+      var isProjectSite = location.hostname.slice(-10) === ".github.io" && parts.length > 0;
+      document.getElementById("home-link").href = isProjectSite ? "/" + parts[0] + "/" : "/";
+    })();
+  </script>
+</body>
+</html>

@@ -70,26 +70,8 @@ GitHub Pagesにそのまま置くだけで動作します（ビルド不要・�
 
 ---
 
-## 🌐 GitHub Pagesで公開する方法
 
-**大事なこと：`index.html` はリポジトリの一番上（ルート）に置いてください。**
-zipを展開してできる `my-text-editor/` のようなフォルダごとアップロードすると、404（Not Found）になります。
 
-1. GitHubで新しいリポジトリ（例: `my-text-editor`、**Public** を選択）を作成します。
-2. zipの**中身**（`index.html`、`css/`、`js/`、`404.html`、`.nojekyll`）を、リポジトリの直下にアップロードします。
-3. **Settings → Pages** を開き、**Source** を `Deploy from a branch`、**Branch** を `main` / `/ (root)` にして Save します。
-4. 1〜3分待ち、`https://<ユーザー名>.github.io/<リポジトリ名>/` を開きます。
-
-### 404が出るときの確認項目
-
-| 確認 | 対処 |
-|---|---|
-| リポジトリの一番上に `index.html` があるか | フォルダの中に入っていたら、中身を一番上に移動 |
-| Pages の Source が `/ (root)` になっているか | `/docs` を選んでいたら `/ (root)` に変更 |
-| Branch が正しいか | ファイルをpushしたブランチを選択 |
-| リポジトリが Public か | 無料アカウントでは Private だとPagesが使えません |
-
----
 
 ## 📁 ディレクトリ構成
 
@@ -128,4 +110,4 @@ my-text-editor/
 
 ## 📜 ライセンス
 
-MIT License（必要に応じて変更してください）
+MIT License
